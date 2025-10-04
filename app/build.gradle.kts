@@ -51,10 +51,10 @@ dependencies {
     androidTestImplementation(libs.androidx.espresso.core)
 
     //navigation
-    implementation("androidx.navigation:navigation-fragment-ktx:2.9.5")
+    implementation(libs.androidx.navigation.fragment.ktx)
 
     //koin
-    implementation("io.insert-koin:koin-android:4.1.0")
+    implementation(libs.koin.android)
 
     implementation(project(":feature-login"))
     implementation(project(":feature-home"))

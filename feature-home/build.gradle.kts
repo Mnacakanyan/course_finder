@@ -45,18 +45,18 @@ dependencies {
     androidTestImplementation(libs.androidx.junit)
     androidTestImplementation(libs.androidx.espresso.core)
 
-    implementation("androidx.navigation:navigation-fragment-ktx:2.9.5")
-    implementation("androidx.navigation:navigation-ui-ktx:2.9.5")
+    implementation(libs.androidx.navigation.fragment.ktx)
+    implementation(libs.androidx.navigation.ui.ktx)
 
     // RecyclerView, cardview
-    implementation("androidx.recyclerview:recyclerview:1.3.2")
-    implementation("androidx.cardview:cardview:1.0.0")
+    implementation(libs.androidx.recyclerview)
+    implementation(libs.androidx.cardview)
 
     //koin
-    implementation("io.insert-koin:koin-android:4.1.0")
+    implementation(libs.koin.android)
 
     //glide
-    implementation("com.github.bumptech.glide:glide:5.0.5")
+    implementation(libs.glide)
 
     implementation(project(":core-rest"))
     implementation(project(":core-database"))
