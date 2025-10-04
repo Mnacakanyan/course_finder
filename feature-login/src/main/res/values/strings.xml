@@ -1,0 +1,17 @@
+<resources>
+
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="example_mail">example@gmail.com</string>
+    <string name="password_hint">Введите пароль</string>
+    <string name="sign_up">Вход</string>
+    <string name="no_account">Нету аккаунта?</string>
+    <string name="registration">Регистрация</string>
+
+    <string name="vk_page">https://vk.com</string>
+    <string name="ok_page">https://ok.ru</string>
+    <string name="login">Вход</string>
+    <string name="email">Email</string>
+    <string name="password">Пароль</string>
+    <string name="forgot_password">Забыл пароль</string>
+    <string name="login_error">Email or password is wrong. Try again.</string>
+</resources>

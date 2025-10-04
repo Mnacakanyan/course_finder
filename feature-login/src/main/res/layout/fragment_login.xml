@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    tools:context=".presentation.LoginFragment"
+    android:background="@color/black">
+
+    <TextView
+        android:id="@+id/login_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/login"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/guideline"
+        android:textColor="@color/text_color"
+        android:layout_marginStart="16dp"
+        android:textSize="28sp"
+        android:textFontWeight="400" />
+
+    <TextView
+        android:id="@+id/email_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/email"
+        app:layout_constraintStart_toStartOf="@id/login_text"
+        app:layout_constraintTop_toBottomOf="@id/login_text"
+        android:layout_marginTop="28dp"
+        android:textSize="16sp"
+        android:textColor="@color/text_color"
+        android:textFontWeight="500" />
+
+    <EditText
+        android:id="@+id/email_edit_text"
+        android:layout_width="0dp"
+        android:layout_height="40dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginEnd="16dp"
+        android:background="@drawable/edit_text_bg"
+        android:fontFamily="@font/roboto_condensed_regular"
+        android:hint="@string/example_mail"
+        android:inputType="textEmailAddress"
+        android:paddingLeft="24dp"
+        android:textColorHint="@color/text_color"
+        android:textColor="@color/text_color"
+        android:autofillHints="email"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="@id/email_text"
+        app:layout_constraintTop_toBottomOf="@id/email_text" />
+
+    <TextView
+        android:id="@+id/password_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/password"
+        app:layout_constraintStart_toStartOf="@id/login_text"
+        app:layout_constraintTop_toBottomOf="@id/email_edit_text"
+        android:layout_marginTop="16dp"
+        android:textSize="16sp"
+        android:textColor="@color/text_color"
+        android:textFontWeight="500" />
+
+    <EditText
+        android:id="@+id/password_edit_text"
+        android:layout_width="0dp"
+        android:layout_height="40dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginEnd="16dp"
+        android:background="@drawable/edit_text_bg"
+        android:fontFamily="@font/roboto_condensed_regular"
+        android:hint="@string/password_hint"
+        android:autofillHints="email"
+        android:inputType="textPassword"
+        android:paddingLeft="24dp"
+        android:textColorHint="@color/text_color"
+        android:textColor="@color/text_color"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="@id/password_text"
+        app:layout_constraintTop_toBottomOf="@id/password_text" />
+
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/login_button"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toBottomOf="@id/password_edit_text"
+        app:layout_constraintStart_toStartOf="@id/password_edit_text"
+        app:layout_constraintEnd_toEndOf="@id/password_edit_text"
+        android:layout_marginTop="24dp"
+        android:text="@string/sign_up"
+        android:textColor="@color/white"
+        android:textAllCaps="false"
+        android:textSize="16sp"
+        android:background="@drawable/edit_text_bg"
+        android:backgroundTint="@color/button_bg"
+        android:gravity="center"
+    android:stateListAnimator="@null"
+    />
+
+
+
+    <TextView
+        android:id="@+id/registration_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toBottomOf="@id/login_button"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="16dp"/>
+
+    <TextView
+        android:id="@+id/forgot_password_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toBottomOf="@id/registration_text"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:text="@string/forgot_password"
+        android:layout_marginTop="8dp"
+        android:textColor="@color/button_bg"/>
+
+    <View
+        android:id="@+id/divider"
+        android:layout_width="0dp"
+        android:layout_height="2dp"
+        android:background="@color/divider_color"
+        app:layout_constraintTop_toBottomOf="@id/forgot_password_text"
+        app:layout_constraintStart_toStartOf="@id/login_button"
+        app:layout_constraintEnd_toEndOf="@id/login_button"
+        android:layout_marginTop="32dp"
+        />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/vk_button"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintStart_toStartOf="@id/divider"
+        app:layout_constraintTop_toBottomOf="@id/divider"
+        app:layout_constraintEnd_toEndOf="@id/vertical_guideline"
+        android:layout_marginTop="32dp"
+        android:layout_marginEnd="8dp"
+        android:background="@drawable/vk"
+        app:backgroundTint="@null"/>
+
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/ok_button"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintStart_toStartOf="@id/vertical_guideline"
+        app:layout_constraintTop_toTopOf="@id/vk_button"
+        app:layout_constraintEnd_toEndOf="@id/divider"
+        app:layout_constraintBottom_toBottomOf="@id/vk_button"
+        android:layout_marginStart="8dp"
+        android:background="@drawable/ok"
+        app:backgroundTint="@null"/>
+
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guideline"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintGuide_percent="0.2"
+        android:orientation="horizontal"
+        />
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/vertical_guideline"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintGuide_percent="0.5"
+        android:orientation="vertical"
+        />
+
+
+
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

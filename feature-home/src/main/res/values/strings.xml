@@ -1,0 +1,11 @@
+<resources>
+
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="search_courses">Search courses...</string>
+    <string name="by_pub_date">По дате добавления</string>
+    <string name="profile">Профиль</string>
+    <string name="settings">Настройки</string>
+    <string name="log_out">Выйти из аккаунта</string>
+    <string name="write_to_support">Написать в поддержку</string>
+    <string name="favorites">Избранное</string>
+</resources>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="white">#FFFFFFFF</color>
+    <color name="text_primary">#FFF2F2F3</color>
+    <color name="text_secondary">#B0B0B0</color>
+    <color name="background_dark">#121214</color>
+    <color name="surface_dark">#FF2A2A2A</color>
+    <color name="card_bg">#FF24252A</color>
+    <color name="banner_yellow">#FFC107</color>
+    <color name="divider_light">#414449</color>
+    <color name="sort_green">#2ECC71</color>
+    <color name="link_green">#28A745</color>
+    <color name="hint_gray">#9E9E9E</color>
+    <color name="brand_green">#12B956</color>
+    <color name="chip_overlay">#66000000</color>
+    <color name="overlay_tint">#32333A4D</color>
+    <color name="light_gray">#FF32333A</color>
+</resources>
